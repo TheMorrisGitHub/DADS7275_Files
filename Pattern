@@ -1,10 +1,12 @@
+from urllib.parse import quote
+
 # Pattern:
 
 # Load the dataset
 user = "TheMorrisGitHub"
 repo = "DADS7275_Files"
 
-path = "/pokemon.csv"
+path = "pokemon.csv"
 encoded_path = quote(path)
 
 # Construct the raw URL for the fb.csv file
