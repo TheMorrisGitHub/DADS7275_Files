@@ -1,0 +1,19 @@
+# Pattern:
+
+# Load the dataset
+user = "TheMorrisGitHub"
+repo = "DADS7275_Files"
+
+path = "/pokemon.csv"
+encoded_path = quote(path)
+
+# Construct the raw URL for the fb.csv file
+raw_url = f"https://raw.githubusercontent.com/{user}/{repo}/main/{encoded_path}"
+
+# Read the CSV file directly from the raw URL
+df = pd.read_csv(raw_url)
+
+pd.set_option("display.max_columns", None)
+
+df.head()
+
